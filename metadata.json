@@ -1,0 +1,6 @@
+{
+  "name": "Iron House",
+  "description": "A premium, high-performance gym landing page with a modern dark theme and glowing red accents, programs, pricing, trainer showcases, and live WhatsApp integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
